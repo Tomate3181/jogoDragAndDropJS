@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio de Tecnologias em TI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Desafio de Tecnologias</h1>
+
+        <div id="difficulty-selector">
+            <h2>Escolha o Nível de Dificuldade</h2>
+            <button class="btn" data-difficulty="facil">Fácil (60s)</button>
+            <button class="btn" data-difficulty="medio">Médio (90s)</button>
+            <button class="btn" data-difficulty="dificil">Difícil (120s)</button>
+        </div>
+
+        <div id="game-area" class="hidden">
+            <div id="status-container">
+                <div id="score-container">
+                    Pontuação: <span id="score">100</span>
+                </div>
+                <div id="timer-container">
+                    Tempo: <span id="timer">60</span>s
+                </div>
+                <div id="combo-container">
+                    Combo: <span id="combo-streak">0</span>x
+                </div>
+            </div>
+
+            <div id="items-container">
+                <!-- Itens serão gerados pelo JavaScript -->
+            </div>
+
+            <div id="drop-zones">
+                <div class="drop-zone" data-category="Linguagens de Programação">
+                    <h3>Linguagens de Programação</h3>
+                </div>
+                <div class="drop-zone" data-category="Frameworks / Bibliotecas">
+                    <h3>Frameworks / Bibliotecas</h3>
+                </div>
+                <div class="drop-zone" data-category="Banco de Dados Relacional">
+                    <h3>Banco de Dados Relacional</h3>
+                </div>
+                <div class="drop-zone" data-category="Banco de Dados Não Relacional">
+                    <h3>Banco de Dados Não Relacional</h3>
+                </div>
+            </div>
+
+            <!-- NOVO: Botão para voltar ao menu -->
+            <button id="back-to-menu-btn" class="btn btn-secondary">Voltar ao Menu</button>
+
+        </div>
+    </div>
+    
+    <audio id="correct-sound" src="audios/correct.mp3"></audio>
+    <audio id="wrong-sound" src="audios/wrong.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
